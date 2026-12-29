@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kiany Morales — Portafolio</title>
+<meta name="claude:search" content="Portafolio personal de Kiany Morales, estudiante de Ciberseguridad. Muestra el videojuego LUCID con un control para comparar dos escenas, videos, diseños para redes sociales, experiencia, herramientas y contacto. Estilo minimalista en blanco perla, beige y rosa palo, con letras redondas y cursivas. Un personaje ilustrado camina por la página al bajar y comenta cada sección.">
+<meta name="description" content="Portafolio de Kiany Morales: videojuegos, video y diseño para redes. Estudiante de Ciberseguridad.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Allura&family=Quicksand:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fcf9f5;--beige:#f1e7da;--rosa:#f4dcd8;--card:#fff;--ink:#4a3833;--mute:#75615a;--acc:#a4505d;--line:#ecdfd3}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px;scroll-behavior:smooth}
+body{color-scheme:light;margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Quicksand,Nunito,sans-serif;font-weight:700;line-height:1.12;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4.6vw,44px)}h3{font-size:22px}p{margin:0}a{color:inherit}
+img,video,svg{display:block;max-width:100%}
+.wrap{max-width:1160px;margin:auto;padding:0 clamp(18px,4vw,40px)}
+section{padding:clamp(52px,7vw,92px) 0}
+.script{font:400 40px/1 Allura,cursive;color:var(--acc);display:block}
+.head{max-width:62ch;margin-bottom:34px}.head p{color:var(--mute);margin-top:12px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:99px;font:700 15px Quicksand,sans-serif;text-decoration:none;border:1.5px solid var(--ink)}
+.solid{background:var(--ink);color:var(--bg)}.btns{display:flex;flex-wrap:wrap;gap:12px}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<style>
+nav{position:sticky;top:0;z-index:5;background:#fcf9f5f2;border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:4px 20px;flex-wrap:wrap;min-height:64px}
+nav .script{font-size:32px;text-decoration:none}
+nav div div{display:flex;gap:clamp(13px,2.6vw,28px)}
+nav div div a{font:600 15px/44px Quicksand,sans-serif;text-decoration:none}nav a:hover{color:var(--acc)}
+@media(max-width:600px){nav .wrap{padding-top:8px}nav div div a{font-size:14px;line-height:40px}}
+</style>
+<nav><div class="wrap"><a class="script" href="#inicio">Kiany Morales</a><div><a href="#lucid">LUCID</a><a href="#videos">Videos</a><a href="#disenos">Diseños</a><a href="#sobre-mi">Sobre mí</a><a href="#contacto">Contacto</a></div></div></nav>
+
+<style>
+#inicio{background:var(--rosa);padding:clamp(36px,6vw,76px) 0 clamp(60px,8vw,96px)}
+#inicio .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(32px,5vw,60px);align-items:center}
+#inicio .script{font-size:clamp(42px,5.4vw,58px);margin-bottom:10px}
+h1{font-size:clamp(33px,4.4vw,50px)}
+#inicio p{color:#664f48;font-size:18px;max-width:40ch;margin:18px 0 28px}
+.stage{position:relative;aspect-ratio:1/.84}
+.stage img{position:absolute;border:7px solid #fff;border-radius:22px;object-fit:cover;box-shadow:0 18px 40px #78504629}
+.a{width:80%;aspect-ratio:16/9;right:0;top:0}.b{width:40%;aspect-ratio:4/5;left:0;bottom:0}.c{width:44%;aspect-ratio:16/10;right:4%;bottom:5%}
+.stage svg{position:absolute;width:25%;left:33%;bottom:-9%}
+@media(max-width:800px){#inicio .wrap{grid-template-columns:minmax(0,1fr)}.stage{max-width:520px}}
+</style>
+<header id="inicio"><div class="wrap">
+<div><span class="script">Hola, soy Kiany</span>
+<h1>Creo videojuegos, videos y diseños que conectan con la gente.</h1>
+<p>Estudio Ciberseguridad en la Universidad Fidélitas y combino lo técnico con lo creativo.</p>
+<div class="btns"><a class="btn solid" href="#lucid">Ver mis proyectos</a><a class="btn" href="#contacto">Contactarme</a></div></div>
+<div class="stage"><img class="a" src="img/lucid-apartamento.jpg" alt="Sala del apartamento en el videojuego LUCID"><img class="b" src="img/apb-sorteo.jpg" alt="Post de sorteo navideño para Any Pink Beauty"><img class="c" src="img/lucid-companero.jpg" alt="El Compañero, personaje de LUCID, en un vidrio"><svg class="ill" viewBox="0 0 200 200" role="img" aria-label="Celular sonriente grabando"><g fill="none" stroke="#4a3833" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path fill="#e9a9ab" stroke-width="3.5" d="M38 44 Q40.52 55.48 52 58 Q40.52 60.52 38 72 Q35.48 60.52 24 58 Q35.48 55.48 38 44Z"/><path fill="#efe2d2" stroke-width="3.5" d="M164 140 Q165.8 148.2 174 150 Q165.8 151.8 164 160 Q162.2 151.8 154 150 Q162.2 148.2 164 140Z"/><circle cx="162" cy="48" r="4" fill="#e9a9ab" stroke="none"/><circle cx="36" cy="150" r="3.5" fill="#efe2d2" stroke="none"/><g transform="rotate(-8 100 100)"><rect x="62" y="35" width="76" height="130" rx="16" fill="#fcf9f5"/><rect x="72" y="50" width="56" height="98" rx="8" fill="#f4dcd8" stroke="none"/><path d="M92 43 H108" stroke-width="4"/><circle cx="120" cy="61" r="5" fill="#d9727d" stroke="none"/><g stroke="none"><circle cx="89" cy="92" r="4.5" fill="#4a3833"/><circle cx="111" cy="92" r="4.5" fill="#4a3833"/><ellipse cx="79" cy="101" rx="6.5" ry="4" fill="#e9a9ab"/><ellipse cx="121" cy="101" rx="6.5" ry="4" fill="#e9a9ab"/></g><path d="M91 103 Q100 112 109 103" stroke-width="4"/></g></g></svg></div>
+</div></header>
+
+<style>
+.ab{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:16/9;background:var(--beige)}
+.ab img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#casa{clip-path:inset(0 0 0 var(--x,50%))}
+.ab i{position:absolute;top:0;bottom:0;left:var(--x,50%);width:4px;margin-left:-2px;background:#fff}
+.ab i::after{content:"";position:absolute;top:50%;left:50%;width:44px;height:44px;margin:-22px;border-radius:50%;background:#fff;box-shadow:0 4px 14px #0004}
+.ab input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y}
+.ab:focus-within{outline:3px solid var(--acc);outline-offset:3px}
+.cap{display:flex;justify-content:space-between;gap:16px;font:600 14px/1.4 Quicksand,sans-serif;color:var(--mute);margin:12px 6px 30px}.cap span:last-child{text-align:right}
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:34px}
+.nums div{background:var(--rosa);border-radius:22px;padding:16px 18px;font-size:15px;line-height:1.35}
+.nums b{display:block;font:700 clamp(30px,4vw,42px)/1.15 Quicksand,sans-serif;color:var(--acc)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,48px)}
+.two h3{margin-bottom:10px}.two p+p{margin-top:12px}
+.two ul{margin:0;padding-left:20px}.two li{margin-bottom:10px}
+#lucid .btns{margin-top:30px}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}.nums{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section id="lucid"><div class="wrap">
+<div class="head"><span class="script">proyecto principal</span><h2>LUCID, un videojuego sobre la soledad</h2>
+<p>Una experiencia 3D en primera persona sobre alguien que dejó de salir de su casa. No busca asustar: busca que te pongas en su lugar.</p></div>
+<div class="ab"><img src="img/lucid-hospital.jpg" alt="La sala vista como un hospital blanco y frío"><img id="casa" src="img/lucid-apartamento.jpg" alt="La misma sala como un apartamento cálido"><i></i><input id="corte" type="range" min="0" max="100" value="50" aria-label="Comparar el hospital con el apartamento real"></div>
+<div class="cap"><span>El hospital que ve el personaje</span><span>El apartamento real. Desliza para comparar</span></div>
+<div class="nums"><div><b>3</b>actos, con final y epílogo</div><div><b>6</b>puzles con tres caminos cada uno</div><div><b>33</b>pruebas automáticas</div><div><b>5</b>semanas de desarrollo</div></div>
+<div class="two">
+<div><h3>De la idea al juego completo</h3>
+<p>LUCID nació durante mi práctica en la UCR, cuando descubrí Godot. Definí la historia, los personajes y los puzles, y llevé el proyecto desde un plano de cajas grises hasta un juego que se puede terminar.</p>
+<p>Lo desarrollé en Godot 4.7 y Blender, con Claude Code como asistente de programación. También hice el guion y la edición de su video de presentación.</p></div>
+<div><h3>Seguridad y cuidado de las personas</h3>
+<ul><li><b>Clave protegida:</b> el juego nunca conoce la clave de la IA; está guardada como secreto en un servidor de Cloudflare.</li>
+<li><b>Límites de uso:</b> hay topes por conexión, por partida y por día para evitar abusos.</li>
+<li><b>Privacidad:</b> el servidor no guarda lo que la persona escribe.</li>
+<li><b>Ayuda real:</b> si alguien no está bien, el juego muestra líneas de apoyo.</li></ul></div></div>
+<div class="btns"><a class="btn solid" href="https://youtu.be/UlXslKdvqac" target="_blank" rel="noopener">Ver el video de LUCID</a><a class="btn" href="https://github.com/KianyMorales/Lucid_game" target="_blank" rel="noopener">Ver el código en GitHub</a></div>
+</div></section>
+
+<style>
+#videos{background:var(--beige)}
+.vids{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.card{background:var(--card);border-radius:28px;padding:14px 14px 24px;display:flex;flex-direction:column;gap:12px}
+.card>:not(.pic){margin:0 8px}.card p{font-size:16px;color:var(--mute)}
+.card .kind{font:600 14px Quicksand,sans-serif;color:var(--acc)}
+.pic{position:relative;display:grid;place-items:center;aspect-ratio:16/10;border-radius:18px;overflow:hidden}
+.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pic svg{height:100%;position:absolute;right:0;bottom:0;width:62%}
+.pic::after{content:"▶";font-family:sans-serif;position:absolute;left:14px;bottom:14px;width:48px;height:48px;border-radius:50%;background:#fff;display:grid;place-items:center;color:var(--ink);padding-left:3px}
+.card strong{color:var(--ink)}
+@media(max-width:900px){.vids{grid-template-columns:minmax(0,1fr)}.vids .pic{aspect-ratio:16/8}}
+</style>
+<section id="videos"><div class="wrap">
+<div class="head"><span class="script">videos</span><h2>De la idea a la edición final</h2><p>En los tres hice la idea, el guion, la grabación y la edición en CapCut.</p></div>
+<div class="vids">
+<article class="card"><a class="pic" style="background:#f4dcd8" href="https://youtube.com/shorts/z_wg3I30DLI" target="_blank" rel="noopener" aria-label="Ver el video del chat de difusión en YouTube"><svg class="ill" viewBox="0 0 200 200" role="img" aria-label="Celular sonriente grabando"><g fill="none" stroke="#4a3833" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path fill="#e9a9ab" stroke-width="3.5" d="M38 44 Q40.52 55.48 52 58 Q40.52 60.52 38 72 Q35.48 60.52 24 58 Q35.48 55.48 38 44Z"/><path fill="#efe2d2" stroke-width="3.5" d="M164 140 Q165.8 148.2 174 150 Q165.8 151.8 164 160 Q162.2 151.8 154 150 Q162.2 148.2 164 140Z"/><circle cx="162" cy="48" r="4" fill="#e9a9ab" stroke="none"/><circle cx="36" cy="150" r="3.5" fill="#efe2d2" stroke="none"/><g transform="rotate(-8 100 100)"><rect x="62" y="35" width="76" height="130" rx="16" fill="#fcf9f5"/><rect x="72" y="50" width="56" height="98" rx="8" fill="#f4dcd8" stroke="none"/><path d="M92 43 H108" stroke-width="4"/><circle cx="120" cy="61" r="5" fill="#d9727d" stroke="none"/><g stroke="none"><circle cx="89" cy="92" r="4.5" fill="#4a3833"/><circle cx="111" cy="92" r="4.5" fill="#4a3833"/><ellipse cx="79" cy="101" rx="6.5" ry="4" fill="#e9a9ab"/><ellipse cx="121" cy="101" rx="6.5" ry="4" fill="#e9a9ab"/></g><path d="M91 103 Q100 112 109 103" stroke-width="4"/></g></g></svg></a><span class="kind">Publicado en Instagram</span><h3>Campaña para un chat de difusión</h3><p><strong>40 clics en el enlace con 354 visualizaciones.</strong> Invita a unirse a un chat de sorteos, talleres y actividades.</p></article>
+<article class="card"><a class="pic" style="background:#e6d3c0" href="https://youtu.be/MdrDNPUMAx0" target="_blank" rel="noopener" aria-label="Ver el video de la práctica en YouTube"><svg class="ill" viewBox="0 0 200 200" role="img" aria-label="Claqueta de cine sonriente"><g fill="none" stroke="#4a3833" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><rect x="45" y="82" width="110" height="85" rx="12" fill="#efe2d2"/><path d="M45 102 H155"/><g transform="rotate(-12 45 78)"><path fill="#e9a9ab" stroke="none" d="M62 54 L78 54 L68 76 L52 76Z M94 54 L110 54 L100 76 L84 76Z M126 54 L142 54 L132 76 L116 76Z"/><rect x="45" y="54" width="110" height="22" rx="6"/></g><circle cx="49" cy="79" r="5" fill="#4a3833" stroke="none"/><g stroke="none"><circle cx="88" cy="128" r="4.5" fill="#4a3833"/><circle cx="112" cy="128" r="4.5" fill="#4a3833"/><ellipse cx="78" cy="137" rx="6.5" ry="4" fill="#e9a9ab"/><ellipse cx="122" cy="137" rx="6.5" ry="4" fill="#e9a9ab"/></g><path d="M91 139 Q100 148 109 139" stroke-width="4"/><path fill="#f4dcd8" stroke-width="3.5" d="M170 50 Q171.8 58.2 180 60 Q171.8 61.8 170 70 Q168.2 61.8 160 60 Q168.2 58.2 170 50Z"/></g></svg></a><span class="kind">Proyecto académico</span><h3>Mi práctica en la UCR</h3><p>Le cuenta a otros estudiantes cómo es hacer una práctica, con mi propia experiencia.</p></article>
+<article class="card"><a class="pic" href="https://youtu.be/UlXslKdvqac" target="_blank" rel="noopener" aria-label="Ver el video de LUCID en YouTube"><img src="img/lucid-companero.jpg" alt=""></a><span class="kind">Proyecto académico</span><h3>Presentación de LUCID</h3><p>Explica de qué trata el juego, cómo se juega y de dónde nació, en menos de tres minutos.</p></article>
+</div></div></section>
+
+<style>.des .pic{aspect-ratio:4/5}.des .pic::after{content:none}.des video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.des .card{background:none;padding:0}</style>
+<section id="disenos"><div class="wrap">
+<div class="head"><span class="script">diseño</span><h2>Diseños para Any Pink Beauty</h2><p>Piezas para las redes de una tienda de productos de belleza y accesorios.</p></div>
+<div class="vids des">
+<article class="card"><div class="pic"><img src="img/apb-sorteo.jpg" alt="Post del sorteo Santa toca tu puerta con todos los premios" loading="lazy"></div><h3>Santa toca tu puerta</h3><p>Anuncia el sorteo navideño con todos los premios a la vista.</p></article>
+<article class="card"><div class="pic"><img src="img/apb-horario.jpg" alt="Post de horario navideño con un muñeco de nieve" loading="lazy"></div><h3>Horario navideño</h3><p>Separa los días y las horas en tarjetas fáciles de leer.</p></article>
+<article class="card"><div class="pic"><video src="img/apb-video.mp4" poster="img/apb-video.jpg" controls muted loop playsinline preload="none" aria-label="Video de termos que caen en una canasta de compras"></video></div><h3>¿Por qué una?</h3><p>Video animado que cierra con una pregunta para invitar a comentar.</p></article>
+</div></div></section>
+
+<style>
+#sobre-mi{background:var(--rosa)}
+#sobre-mi .head{max-width:70ch}#sobre-mi .head p{color:var(--ink)}
+.box{background:var(--card);border-radius:28px;padding:clamp(22px,3vw,34px)}
+.box h3{margin-bottom:4px}.box .kind{font:600 15px Quicksand,sans-serif;color:var(--acc);margin-bottom:14px}
+.box+.box{margin-top:0}hr{border:0;border-top:1px solid var(--line);margin:22px 0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 22px}.chips:last-child{margin-bottom:0}
+.chips span{background:var(--beige);border-radius:99px;padding:6px 15px;font:600 15px Quicksand,sans-serif}
+.box h4{font:700 16px Quicksand,sans-serif;margin:0}
+.soy{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:36px}.soy h3{margin-bottom:6px}
+@media(max-width:760px){.soy{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="sobre-mi"><div class="wrap">
+<div class="head"><span class="script">sobre mí</span><h2>Entre lo técnico y lo creativo</h2>
+<p>Me gusta entender cómo funcionan las cosas y también encontrar la forma de contarlas. Por eso estudio Ciberseguridad y, a la vez, hago videojuegos, videos y diseños.</p></div>
+<div class="two">
+<div class="box"><h3>Práctica en la Universidad de Costa Rica</h3><p class="kind">Escuela de Ciencias de la Computación e Informática</p>
+<ul><li>Trabajé con docentes de varias áreas de la escuela.</li><li>Apliqué estudios para la investigación de mi supervisor, con trato directo con las personas.</li><li>Amplié mis conocimientos en programación de aplicaciones.</li><li>Apoyé en labores administrativas y archivo de documentos.</li></ul>
+<hr><h3>Ciberseguridad</h3><p class="kind" style="margin:0">Universidad Fidélitas · Estudios en curso</p></div>
+<div class="box"><h3 style="margin-bottom:18px">Herramientas que uso</h3>
+<h4>Videojuegos y código</h4><div class="chips"><span>Godot</span><span>Blender</span><span>GitHub</span><span>Claude Code</span><span>Cloudflare</span></div>
+<h4>Contenido y diseño</h4><div class="chips"><span>CapCut</span><span>Canva</span><span>Instagram</span></div></div></div>
+<div class="soy">
+<div><h3>Termino lo que empiezo</h3><p>LUCID pasó de una idea a un juego completo, con una bitácora de 79 entradas.</p></div>
+<div><h3>Pienso en quien está del otro lado</h3><p>En LUCID cuidé que ningún texto marcara género, para que cualquiera pudiera verse en la historia.</p></div>
+<div><h3>Reviso los resultados</h3><p>Después de publicar miro los números para saber qué funcionó.</p></div></div>
+</div></section>
+
+<style>#contacto{text-align:center}#contacto svg{width:120px;margin:0 auto}#contacto .script{font-size:clamp(50px,7vw,76px)}#contacto p{color:var(--mute);margin:12px 0 22px}
+.mail{font:700 clamp(19px,3.4vw,30px) Quicksand,sans-serif;text-underline-offset:8px;overflow-wrap:anywhere}#contacto .btns{justify-content:center;margin-top:30px}</style>
+<section id="contacto"><div class="wrap"><svg class="ill" viewBox="0 0 200 200" role="img" aria-label="Sobre de correo sonriente con corazón"><g fill="none" stroke="#4a3833" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><rect x="40" y="52" width="120" height="100" rx="12" fill="#fcf9f5"/><path d="M45 58 L100 96 L155 58"/><path fill="#e9a9ab" stroke-width="4" d="M100 108 C82 96 85 80 94 82 Q99 83 100 89 Q101 83 106 82 C115 80 118 96 100 108Z"/><g stroke="none"><circle cx="86" cy="124" r="4.5" fill="#4a3833"/><circle cx="114" cy="124" r="4.5" fill="#4a3833"/><ellipse cx="76" cy="133" rx="6.5" ry="4" fill="#e9a9ab"/><ellipse cx="124" cy="133" rx="6.5" ry="4" fill="#e9a9ab"/></g><path d="M91 135 Q100 144 109 135" stroke-width="4"/><path fill="#e9a9ab" stroke-width="3.5" d="M168 34 Q169.8 42.2 178 44 Q169.8 45.8 168 54 Q166.2 45.8 158 44 Q166.2 42.2 168 34Z"/><circle cx="30" cy="66" r="4" fill="#efe2d2" stroke="none"/></g></svg><span class="script">hablemos</span><p>Escríbeme si crees que puedo aportar a tu equipo.</p>
+<a class="mail" href="mailto:kianymorales13@gmail.com">kianymorales13@gmail.com</a>
+<div class="btns"><a class="btn solid" href="https://wa.me/50660521068" target="_blank" rel="noopener">WhatsApp · 6052 1068</a><a class="btn solid" href="tel:+50670725527">Llamadas · 7072 5527</a></div>
+<div class="btns" style="margin-top:12px"><a class="btn" href="https://github.com/KianyMorales" target="_blank" rel="noopener">GitHub · KianyMorales</a><a class="btn" href="https://www.instagram.com/kiany__mv" target="_blank" rel="noopener">Instagram · @kiany__mv</a></div>
+</div></section>
+<script>{const r=document.getElementById('corte');r.addEventListener('input',()=>r.parentElement.style.setProperty('--x',r.value+'%'))}</script>
+<style>
+#mini{position:fixed;left:0;bottom:0;z-index:6;width:104px;border:0;padding:0;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
+#mini svg{width:100%;overflow:visible;filter:drop-shadow(0 4px 8px #4a383330)}
+#mini.izq svg{transform:scaleX(-1)}
+#mini .pierna,#mini .brazo,#mini .todo{transform-box:view-box}
+#mini .p1,#mini .p2{transform-origin:60px 126px}#mini .saluda{transform-origin:42px 98px}
+#mini.anda .p1{animation:paso .42s infinite alternate ease-in-out}
+#mini.anda .p2{animation:paso .42s infinite alternate-reverse ease-in-out}
+#mini.anda .todo{animation:bote .21s infinite alternate ease-in-out}
+#mini.salta .todo{animation:salto .5s ease-out}
+#mini.salta .saluda,#mini[data-s=inicio] .saluda,#mini[data-s=contacto] .saluda{animation:hola .45s 6 alternate ease-in-out}
+#mini .ojos{animation:ojos 4.5s infinite;transform-box:fill-box;transform-origin:center}
+#mini .cosa{display:none}
+#mini[data-s=lucid] .c-lucid,#mini[data-s=videos] .c-videos,#mini[data-s=disenos] .c-disenos,#mini[data-s=sobre-mi] .c-sobre-mi,#mini[data-s=contacto] .c-contacto{display:inline}
+@keyframes paso{from{transform:rotate(-16deg)}to{transform:rotate(16deg)}}
+@keyframes bote{to{transform:translateY(-3px)}}
+@keyframes salto{40%{transform:translateY(-26px)}}
+@keyframes hola{from{transform:rotate(95deg)}to{transform:rotate(135deg)}}
+@keyframes ojos{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
+#dice{position:fixed;left:0;bottom:44px;z-index:6;width:max-content;max-width:230px;background:#fff;border:2px solid var(--ink);border-radius:18px;padding:10px 14px;font:600 15px/1.35 Quicksand,sans-serif;opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s}
+#dice.ver{opacity:1;visibility:visible}
+#dice button{display:block;border:0;background:none;padding:6px 0 0;font:600 13px Quicksand,sans-serif;color:var(--mute);text-decoration:underline;cursor:pointer}
+#contacto{padding-bottom:190px}
+@media(max-width:600px){#mini{width:72px}#dice{bottom:24px;max-width:min(200px,calc(50vw - 50px));font-size:14px}#contacto{padding-bottom:150px}}
+</style>
+<div id="dice"><span aria-live="polite"></span><button type="button">Ocultar personaje</button></div>
+<button id="mini" type="button" data-s="inicio" aria-label="Personaje de Kiany: toca para escuchar un dato">
+<svg viewBox="0 0 120 168" aria-hidden="true"><g class="todo" fill="none" stroke="#4a3833" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<path fill="#6b4638" d="M25 50C22 14 98 14 95 50C95 74 104 88 96 104C84 112 36 112 24 104C16 88 25 74 25 50Z"/>
+<g class="p1"><path d="M52 124V152" stroke="#4a3833" stroke-width="13"/><path d="M52 124V152" stroke="#f6d3bd" stroke-width="7"/><path fill="#fff" d="M45 151H58Q65 153 64 161H45Z"/></g>
+<g class="p2"><path d="M68 124V152" stroke="#4a3833" stroke-width="13"/><path d="M68 124V152" stroke="#f6d3bd" stroke-width="7"/><path fill="#fff" d="M61 151H74Q81 153 80 161H61Z"/></g>
+<path fill="#e9a9ab" d="M47 88H73L86 128Q60 137 34 128Z"/><path fill="#fcf9f5" d="M48 88Q60 101 72 88Z"/>
+<g class="saluda"><path d="M43 97L31 114" stroke-width="13"/><path d="M43 97L31 114" stroke="#e9a9ab" stroke-width="7"/><circle cx="30" cy="116" r="5.5" fill="#f6d3bd"/></g>
+<path d="M77 97L90 110" stroke-width="13"/><path d="M77 97L90 110" stroke="#e9a9ab" stroke-width="7"/>
+<g class="cosa c-lucid"><rect x="82" y="104" width="32" height="20" rx="9" fill="#cfe0e8"/><path d="M90 114H97M93.500 110.500V117.500" stroke-width="2.500"/><circle cx="106" cy="114" r="2.500" fill="#4a3833" stroke="none"/></g>
+<g class="cosa c-videos"><rect x="82" y="100" width="25" height="20" rx="5" fill="#efe2d2"/><path fill="#efe2d2" d="M107 107L117 102V118L107 113Z"/><circle cx="90" cy="107" r="2.500" fill="#d9727d" stroke="none"/></g>
+<g class="cosa c-disenos"><path fill="#efe2d2" d="M84 112C84 98 114 98 115 111C116 118 106 114 105 119C104 126 84 125 84 112Z"/><g stroke="none"><circle cx="92" cy="110" r="2.800" fill="#d9727d"/><circle cx="100" cy="106" r="2.800" fill="#8fb3c4"/><circle cx="108" cy="110" r="2.800" fill="#a9bf98"/></g></g>
+<g class="cosa c-sobre-mi"><path d="M92 107V101Q92 94 99 94Q106 94 106 101V107"/><rect x="86" y="106" width="26" height="20" rx="5" fill="#fcf9f5"/><path fill="#d9727d" stroke="none" d="M99 121C91 116 93 110 97 111Q99 112 99 113Q99 112 101 111C105 110 107 116 99 121Z"/></g>
+<g class="cosa c-contacto"><rect x="83" y="103" width="32" height="22" rx="4" fill="#fcf9f5"/><path d="M85 105L99 116L113 105"/></g>
+<circle cx="91" cy="112" r="5.500" fill="#f6d3bd"/>
+<path fill="#f6d3bd" d="M33 54C33 30 87 30 87 54C87 80 74 88 60 88C46 88 33 80 33 54Z"/>
+<path fill="#6b4638" d="M31 60C27 24 50 21 62 22C82 22 93 34 89 60C84 54 80 46 78 40C66 49 46 50 39 46C37 51 34 56 31 60Z"/>
+<g class="ojos" fill="#4a3833" stroke="none"><ellipse cx="48" cy="63" rx="3.800" ry="5"/><ellipse cx="72" cy="63" rx="3.800" ry="5"/><circle cx="49.500" cy="61" r="1.400" fill="#fff"/><circle cx="73.500" cy="61" r="1.400" fill="#fff"/></g>
+<g fill="#e9a9ab" stroke="none"><ellipse cx="41" cy="72" rx="5" ry="3.200"/><ellipse cx="79" cy="72" rx="5" ry="3.200"/></g><path d="M54 73Q60 80 66 73" stroke-width="3"/>
+<path fill="#f4b9c0" d="M80 25L67 16Q64 25 69 33ZM80 25L93 16Q96 25 91 33Z"/><circle cx="80" cy="25" r="4.500" fill="#d9727d"/>
+</g></svg></button>
+<script>{
+const frases={
+ 'inicio':['¡Hola! Baja y te acompaño.','Tócame en cada parte y te cuento algo.'],
+ 'lucid':['Este es mi proyecto más grande.','Mueve el círculo blanco para ver las dos caras de la sala.'],
+ 'videos':['Idea, guion, cámara y edición: lo hice todo.','Toca un video para verlo en YouTube.'],
+ 'disenos':['Estos son mis diseños para redes.','El último es un video. ¡Dale reproducir!'],
+ 'sobre-mi':['Aquí te cuento más de mí.','Lo mío es unir lo técnico con lo creativo.'],
+ 'contacto':['¡Llegamos! ¿Hablamos?','Escríbeme por WhatsApp o llámame.']};
+const mini=document.getElementById('mini'),dice=document.getElementById('dice'),texto=dice.firstElementChild;
+const quieta=matchMedia('(prefers-reduced-motion:reduce)'),zonas=Object.keys(frases).map(id=>document.getElementById(id));
+let x=null,ultimo=scrollY,zona='',n=0,reloj,pide=0;
+const meta=()=>{const alto=document.documentElement.scrollHeight-innerHeight;return 10+(alto>0?Math.min(1,Math.max(0,scrollY/alto)):0)*(document.documentElement.clientWidth-mini.offsetWidth-20)};
+const hablar=t=>{texto.textContent=t;dice.classList.add('ver');clearTimeout(reloj);reloj=setTimeout(()=>dice.classList.remove('ver'),4500)};
+const poner=()=>{mini.style.left=x+'px';const der=x+mini.offsetWidth+4;dice.style.left=(der+dice.offsetWidth<document.documentElement.clientWidth-10?der:Math.max(10,x-dice.offsetWidth-4))+'px'};
+const paso=()=>{const m=meta(),d=m-x;
+ if(quieta.matches||Math.abs(d)<.6){x=m;mini.classList.remove('anda');poner();pide=0;return}
+ x+=d*.09;mini.classList.add('anda');poner();pide=requestAnimationFrame(paso)};
+const mirar=()=>{
+ if(Math.abs(scrollY-ultimo)>3){mini.classList.toggle('izq',scrollY<ultimo);ultimo=scrollY}
+ const fin=scrollY+innerHeight>=document.documentElement.scrollHeight-4;
+ const z=fin?'contacto':zonas.filter(e=>e.getBoundingClientRect().top<innerHeight*.5).pop()?.id||'inicio';
+ if(z!==zona){zona=mini.dataset.s=z;n=0;hablar(frases[z][0])}
+ if(!pide)pide=requestAnimationFrame(paso)};
+mini.addEventListener('click',()=>{n=1-n;hablar(frases[zona][n]);poner();mini.classList.remove('salta');void mini.offsetWidth;mini.classList.add('salta')});
+mini.addEventListener('animationend',e=>{if(e.animationName==='salto')mini.classList.remove('salta')});
+dice.querySelector('button').addEventListener('click',()=>{mini.hidden=dice.hidden=true});
+addEventListener('scroll',mirar,{passive:true});addEventListener('resize',mirar);
+x=meta();mirar();
+}</script>
+</body>
+</html>
